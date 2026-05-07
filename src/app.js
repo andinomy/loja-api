@@ -1,12 +1,9 @@
 const express = require('express');
-// Importa o framework Express, utilizado para criar o servidor HTTP e
-gerenciar rotas
+// Importa o framework Express, utilizado para criar o servidor HTTP e gerenciar rotas
 const cors = require('cors');
-// Importa o middleware que permite o compartilhamento de recursos entre
-diferentes origens (Cross-Origin Resource Sharing)
+// Importa o middleware que permite o compartilhamento de recursos entre diferentes origens (Cross-Origin Resource Sharing)
 const helmet = require('helmet');
-// Importa o middleware de segurança que adiciona cabeçalhos HTTP para proteger
-contra ataques comuns
+// Importa o middleware de segurança que adiciona cabeçalhos HTTP para proteger contra ataques comuns
 const productRoutes = require('./routes/productRoutes');
 // Importa as rotas relacionadas aos produtos
 const errorMiddleware = require('./middlewares/errorMiddleware');
